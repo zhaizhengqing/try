@@ -2,7 +2,7 @@
 This repo is a play ground for trying different things, such as courses, opensource projects even hardwares. Some tools and web site which are used in this docs are good to use in China, you may need to change according your own location.
 
 ## OS
-For software development, I prefer using ubuntu 24.04 and 26.04, all commands should work on them.
+Ubuntu 24.04 or 26.04 are used in this project.
 
 ## configure env
 Copy .env.template to .env and fill in your apikeys.
